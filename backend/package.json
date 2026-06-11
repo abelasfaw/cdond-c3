@@ -51,7 +51,7 @@
     "express": "^4.17.1",
     "express-jwt": "^5.3.1",
     "glee-jwks-rsa": "^1.1.0",
-    "joi": "^14.3.1",
+    "joi": "^18.2.1",
     "jsonwebtoken": "^8.5.1",
     "moment-timezone": "^0.5.28",
     "passport": "^0.4.1",
